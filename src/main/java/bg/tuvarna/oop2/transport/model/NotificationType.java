@@ -1,10 +1,10 @@
 package bg.tuvarna.oop2.transport.model;
 
 public enum NotificationType {
-    NEW_TRIP_REQUEST("Новопостъпила заявка за пътуване"),
-    PERIODIC_SALES_REPORT("Периодично уведомление за продадени билети"),
-    CANCELLED_TRIP("Отменено пътуване"),
-    UPCOMING_UNSOLD_TICKETS("Наближаващо пътуване с непродадени билети");
+    NEW_TRIP_REQUEST("New Trip Request"),
+    PERIODIC_SALES_REPORT("Periodic Ticket Sales Report"),
+    CANCELLED_TRIP("Cancelled Trip"),
+    UPCOMING_UNSOLD_TICKETS("Upcoming Trip with Unsold Tickets");
 
     private final String displayName;
 

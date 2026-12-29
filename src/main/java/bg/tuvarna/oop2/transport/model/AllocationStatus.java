@@ -1,9 +1,9 @@
 package bg.tuvarna.oop2.transport.model;
 
 public enum AllocationStatus {
-    PENDING("Чакаща"),
-    APPROVED("Потвърдена"),
-    REJECTED("Отхвърлена");
+    PENDING("Pending"),
+    APPROVED("Approved"),
+    REJECTED("Rejected");
 
     private final String displayName;
 

@@ -1,9 +1,9 @@
 package bg.tuvarna.oop2.transport.model;
 
 public enum TripStatus {
-    ACTIVE("Активно"),
-    CANCELLED("Отменено"),
-    COMPLETED("Приключено");
+    ACTIVE("Active"),
+    CANCELLED("Cancelled"),
+    COMPLETED("Completed");
 
     private final String displayName;
 

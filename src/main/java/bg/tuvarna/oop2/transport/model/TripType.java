@@ -1,10 +1,10 @@
 package bg.tuvarna.oop2.transport.model;
 
 public enum TripType {
-    ONE_WAY("Еднопосочно"),
-    ROUND_TRIP("Двупосочно"),
-    EXCURSION("Екскурзия"),
-    EXPRESS("Експресно");
+    ONE_WAY("One-Way"),
+    ROUND_TRIP("Round Trip"),
+    EXCURSION("Excursion"),
+    EXPRESS("Express");
 
     private final String displayName;
 

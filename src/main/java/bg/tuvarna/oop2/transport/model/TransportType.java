@@ -1,10 +1,10 @@
 package bg.tuvarna.oop2.transport.model;
 
 public enum TransportType {
-    BUS("Автобус"),
-    TRAIN("Влак"),
-    AIRPLANE("Самолет"),
-    SHIP("Кораб");
+    BUS("Bus"),
+    TRAIN("Train"),
+    AIRPLANE("Airplane"),
+    SHIP("Ship");
 
     private final String displayName;
 

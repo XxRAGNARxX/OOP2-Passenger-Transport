@@ -92,6 +92,6 @@ public class ClientProfile {
 
     @Override
     public String toString() {
-        return fullName + " [" + personalId + "] (Оценка: " + rating + ")";
+        return fullName + " [" + personalId + "] (Rating: " + rating + ")";
     }
 }

@@ -1,10 +1,10 @@
 package bg.tuvarna.oop2.transport.model;
 
 public enum TicketStatus {
-    AVAILABLE("Свободен"),
-    BOOKED("Резервиран"),
-    SOLD("Продаден"),
-    CANCELLED("Отменен");
+    AVAILABLE("Available"),
+    BOOKED("Booked"),
+    SOLD("Sold"),
+    CANCELLED("Cancelled");
 
     private final String displayName;
 
